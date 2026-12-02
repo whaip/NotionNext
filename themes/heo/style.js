@@ -194,6 +194,145 @@ const Style = () => {
         }
       }
 
+
+      #theme-heo .heo-home {
+        --heo-home-border: #e4ddd3;
+        --heo-home-surface: #fffdf9;
+        --heo-home-shadow: 0 10px 30px #36251c0d;
+      }
+
+      .dark #theme-heo .heo-home {
+        --heo-home-border: #433832;
+        --heo-home-surface: #251f1c;
+        --heo-home-shadow: 0 10px 30px #0003;
+      }
+
+      #theme-heo .heo-home-hero #banners {
+        min-height: 14rem;
+        background: linear-gradient(135deg, #f8eddf, #f3d7c4);
+        border-color: var(--heo-home-border);
+        border-radius: 1.5rem;
+        box-shadow: var(--heo-home-shadow);
+      }
+
+      .dark #theme-heo .heo-home-hero #banners {
+        background: linear-gradient(135deg, #32251f, #50352b);
+      }
+
+      #theme-heo .heo-home-hero .tags-group-all {
+        opacity: 0.2;
+        pointer-events: none;
+      }
+
+      #theme-heo .heo-home-hero .tags-group-wrapper {
+        animation: none;
+      }
+
+      #theme-heo .heo-home-hero #banner-title > :first-child {
+        font-size: clamp(1.55rem, 3vw, 2.65rem);
+        line-height: 1.2;
+        letter-spacing: -0.035em;
+        color: #3b281f;
+      }
+
+      .dark #theme-heo .heo-home-hero #banner-title > :first-child {
+        color: #fff3e8;
+      }
+
+      #theme-heo .heo-home-shortcuts > a {
+        min-width: 0;
+        width: auto;
+        height: auto;
+        min-height: 3.5rem;
+        flex: 1;
+        border-radius: 1rem;
+        background: #633d32;
+        color: #fff;
+      }
+
+      #theme-heo .heo-home-shortcuts > a:nth-child(2) {
+        background: #465e51;
+      }
+
+      #theme-heo .heo-home-shortcuts > a:nth-child(3) {
+        background: #5c4c68;
+      }
+
+      #theme-heo .heo-home-shortcuts > a:hover {
+        filter: brightness(1.13);
+      }
+
+      #theme-heo .heo-home a:focus-visible {
+        outline: 2px solid var(--heo-color-primary);
+        outline-offset: 2px;
+      }
+
+      #theme-heo .heo-home-shortcuts > a:focus-visible {
+        outline-color: #fff;
+        outline-offset: -5px;
+      }
+
+      #theme-heo .heo-home-feed #category-bar,
+      #theme-heo .heo-home-feed .heo-post-card {
+        background: var(--heo-home-surface);
+        border: 1px solid var(--heo-home-border);
+        border-radius: 1.25rem;
+        box-shadow: var(--heo-home-shadow);
+      }
+
+      #theme-heo .heo-home-feed #category-bar {
+        padding-inline: 0.65rem;
+      }
+
+      #theme-heo .heo-home-feed .heo-post-card:hover,
+      #theme-heo .heo-home-feed .heo-post-card:focus-within {
+        border-color: var(--heo-color-primary);
+      }
+
+      #theme-heo .heo-home-feed .heo-post-card header > a {
+        line-height: 1.35;
+      }
+
+      @media (max-width: 1279px) {
+        #theme-heo .heo-home-hero #hero {
+          display: block;
+          overflow: visible;
+        }
+
+        #theme-heo .heo-home-hero #bannerGroup {
+          max-width: none;
+          margin: 0 0 0.75rem;
+        }
+
+        #theme-heo .heo-home-hero #banners {
+          display: flex;
+          min-height: 11rem;
+        }
+
+        #theme-heo .heo-home-hero #banner-title {
+          top: 1.5rem;
+          left: 1.25rem;
+        }
+
+        #theme-heo .heo-home-hero #hero-right-wrapper {
+          overflow-x: auto;
+        }
+
+        #theme-heo .heo-home-shortcuts > a > div:first-child {
+          padding-inline: 0.625rem;
+          font-size: 0.875rem;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        #theme-heo .heo-home *,
+        #theme-heo .heo-home *::before,
+        #theme-heo .heo-home *::after {
+          animation-duration: 0.01ms !important;
+          transition-duration: 0.01ms !important;
+        }
+      }
+
       ${themeConsoleStyle('heo', CONFIG)}
   `}</style>
   )
